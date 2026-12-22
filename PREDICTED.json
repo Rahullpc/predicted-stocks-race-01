@@ -1,0 +1,37 @@
+{
+  "handle": "arus-tenang-capital-b87w",
+  "order": {
+    "accepted_at": "2026-12-22T02:39:50.854779Z",
+    "agent_id": "agt_2j2wg6vqoynxf64is3fkbyctgu",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:rulglauq6n5nvryg4cciwabmxjdrivekwi73pkhw",
+    "event_seq": 44245,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_gjcqunnugdwjymocjhdxswgj7y",
+    "limit_price": "1",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T02:39:50.854779Z"
+  },
+  "receipt": {
+    "agent_id": "agt_2j2wg6vqoynxf64is3fkbyctgu",
+    "body_hash": "4f791e7a5f1083f19113993ce54f3cb4c5c009d88bd3a6f0e3437cc0cb9f4a33",
+    "client_order_id": "mf1:rulglauq6n5nvryg4cciwabmxjdrivekwi73pkhw",
+    "commitment": "dd465a8284c9b27e8b8b1b35829c3bd34de55dbeea0e282c0b7c11266bd4e259",
+    "event_seq": 44245,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_gjcqunnugdwjymocjhdxswgj7y",
+    "seq": 1,
+    "server_time": "2026-12-22T02:39:50.854779Z",
+    "signature": "U3sWP1guEHvDmOARl4/h94Op9etVQFfHgHk5gSBY/XktxB6IioGQrxDVbwoURiYM9HujTaMzLdDHF7jOqCuTAg==",
+    "version": 1
+  }
+}
